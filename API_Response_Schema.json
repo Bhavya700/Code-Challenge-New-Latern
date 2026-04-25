@@ -1,0 +1,14 @@
+{
+    "predictions": [
+        {
+            "case_id": "1001016",
+            "study_id": "2453245",
+            "predicted_is_relevant": true
+        },
+        {
+            "case_id": "1001016",
+            "study_id": "992654",
+            "predicted_is_relevant": false
+        }
+    ]
+}
